@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/pad_l">
+
+    <!-- Top amount row -->
+    <TextView
+        android:id="@+id/tvLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/taka_label"
+        android:textSize="@dimen/text_title"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvAmount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="@dimen/text_title"
+        android:gravity="end"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvLabel"
+        app:layout_constraintStart_toEndOf="@id/tvLabel"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingStart="@dimen/pad_s"/>
+
+    <!-- Left: change table container -->
+    <LinearLayout
+        android:id="@+id/changeTable"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/pad_l"
+        app:layout_constraintTop_toBottomOf="@id/tvLabel"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/keypad"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_weight="1">
+
+        <!-- One row per note -->
+        <!-- You will update the right-side counts from code -->
+        <include layout="@layout/row_note_500"/>
+        <include layout="@layout/row_note_100"/>
+        <include layout="@layout/row_note_50"/>
+        <include layout="@layout/row_note_20"/>
+        <include layout="@layout/row_note_10"/>
+        <include layout="@layout/row_note_5"/>
+        <include layout="@layout/row_note_2"/>
+        <include layout="@layout/row_note_1"/>
+
+    </LinearLayout>
+
+    <!-- Right: keypad -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/keypad"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:paddingTop="@dimen/pad_l"
+        app:layout_constraintTop_toBottomOf="@id/tvLabel"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/changeTable"
+        app:layout_constraintHorizontal_weight="1">
+
+        <!-- Use GridLayout inside for simpler keypad -->
+        <GridLayout
+            android:id="@+id/gridKeys"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:rowCount="4"
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="true"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Row 1 -->
+            <Button style="@style/KeyButton" android:id="@+id/btn1" android:text="1"/>
+            <Button style="@style/KeyButton" android:id="@+id/btn2" android:text="2"/>
+            <Button style="@style/KeyButton" android:id="@+id/btn3" android:text="3"/>
+
+            <!-- Row 2 -->
+            <Button style="@style/KeyButton" android:id="@+id/btn4" android:text="4"/>
+            <Button style="@style/KeyButton" android:id="@+id/btn5" android:text="5"/>
+            <Button style="@style/KeyButton" android:id="@+id/btn6" android:text="6"/>
+
+            <!-- Row 3 -->
+            <Button style="@style/KeyButton" android:id="@+id/btn7" android:text="7"/>
+            <Button style="@style/KeyButton" android:id="@+id/btn8" android:text="8"/>
+            <Button style="@style/KeyButton" android:id="@+id/btn9" android:text="9"/>
+
+            <!-- Row 4 -->
+            <Button style="@style/KeyButton" android:id="@+id/btn0" android:text="0"/>
+            <Button style="@style/KeyButtonWide" android:id="@+id/btnClear" android:text="@string/clear"/>
+
+        </GridLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

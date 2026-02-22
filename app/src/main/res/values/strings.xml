@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">VangtiChai</string>
+    <string name="taka_label">Taka:</string>
+    <string name="clear">CLEAR</string>
+
+    <string name="note_500">500</string>
+    <string name="note_100">100</string>
+    <string name="note_50">50</string>
+    <string name="note_20">20</string>
+    <string name="note_10">10</string>
+    <string name="note_5">5</string>
+    <string name="note_2">2</string>
+    <string name="note_1">1</string>
+    <string name="_100">100:</string>
+    <string name="_0">0</string>
+    <string name="_50">50:</string>
+</resources>

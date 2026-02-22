@@ -1,0 +1,63 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: MD. ZARIF LATIF
+Student ID: 24341187
+Assignment: 01
+Date: 22/02/2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[Y] ChatGPT
+[ ] GitHub Copilot
+[ ] Google Gemini
+[ ] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[Y] Learning/understanding concepts
+[Y] Debugging my code
+[Y] Generating code snippets
+[ ] Writing text content
+[ ] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+Briefly describe what you used AI for and how:
+AI assistance was used as a learning support tool during the development of this Android application. AI was mainly used to clarify Android Studio configuration issues, understand layout implementation using ConstraintLayout, and troubleshoot build and dependency errors. It also helped explain concepts such as activity lifecycle handling, state preservation during screen rotation, and responsive layout design for different device sizes.
+
+All application logic, UI design decisions, testing, and final implementation were completed and verified by me. AI was used only for guidance, debugging assistance, and improving understanding of Android development concepts.
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: activity_main.xml      Section: res
+File: layout-land                Section: res
+File: layout-sw600dp         Section: res
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: _MD._ZARIF_LATIF_____
+Date: __22/02/2026________________
+
+============================================================
+Save as: docs/AI_Declaration.txt
+============================================================
